@@ -116,7 +116,7 @@ function App() {
         <div className="prompt">
           <span className="mac-user">shameer</span>
           <span className="mac-at">@</span>
-          <span className="mac-host">macbook</span>
+          <span className="mac-host">portfolio</span>
           <span className="mac-sep">:</span>
           <span className="mac-path">~/portfolio</span>
           <span className="mac-git">(main)</span>
@@ -144,7 +144,7 @@ function App() {
         <div className="prompt">
           <span className="mac-user">shameer</span>
           <span className="mac-at">@</span>
-          <span className="mac-host">macbook</span>
+          <span className="mac-host">portfolio</span>
           <span className="mac-sep">:</span>
           <span className="mac-path">~/portfolio</span>
           <span className="mac-git">(main)</span>
