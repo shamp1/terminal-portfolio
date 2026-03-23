@@ -3,20 +3,16 @@ import React from "react";
 import "./index.css";
 
 const skills = [
-  "TYPESCRIPT",
-  "REACTJS",
-  "NODEJS",
-  "EXPRESSJS",
-  "JESTJS",
-  "HTML",
-  "CSS",
-  "SKAPA",
-  "GIT",
-  "GCP",
-  "REDUX",
-  "CLOUD RUN",
-  "CLOUD BUILD",
-  "CLOUD STORAGE",
+  "typescript",
+  "reactjs",
+  "nodejs",
+  "expressjs",
+  "jestjs",
+  "html",
+  "css",
+  "git",
+  "redux",
+  "gcp"
 ];
 
 function App() {
@@ -25,7 +21,8 @@ function App() {
       {/* BOOT / HERO */}
       <header className="boot">
         <div className="boot-logo">SHAMEER</div>
-        <div className="boot-logo">MEETHALE&nbsp;PALORATH</div>
+        <div className="boot-logo">MEETHALE&nbsp;PALORATH  <span className="cursor"></span></div>
+
 
         <div className="boot-line">
           <span className="h">ROLE</span> &nbsp; &nbsp;
@@ -71,7 +68,7 @@ function App() {
         <div className="prompt">
           <span className="mac-user">shameer</span>
           <span className="mac-at">@</span>
-          <span className="mac-host">macbook</span>
+          <span className="mac-host">portfolio</span>
           <span className="mac-sep">:</span>
           <span className="mac-path">~/portfolio</span>
           <span className="mac-git">(main)</span>
@@ -88,6 +85,7 @@ function App() {
             deploying production applications using TypeScript, ReactJS,
             NodeJS, ExpressJS, and Google Cloud Platform. Currently working as a
             Software Engineer at IKEA in Helsingborg, Sweden.
+            <span className="cursor"></span>
           </p>
 
           <div className="about-meta">
@@ -178,6 +176,7 @@ function App() {
       {/* FOOTER */}
       <footer>
         © 2026 SHAMEER MEETHALE PALORATH · ALL RIGHTS RESERVED
+        <span className="cursor"></span>
       </footer>
     </div>
   );

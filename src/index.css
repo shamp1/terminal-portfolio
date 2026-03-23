@@ -5,7 +5,7 @@
   --scanline: rgba(0,0,0,0.15);
 
   /* multi-color palette */
-  --c-title: #00e5ff;   /* cyan — name / logo */
+  --c-title: #fff203;   /* cyan — name / logo */
   --c-head: #69ff47;    /* lime — section headers */
   --c-label: #ff9800;   /* amber — labels / keys */
   --c-value: #e0e0e0;   /* light grey — body text */
@@ -110,7 +110,7 @@ body::after {
   font-size: 62px;
   line-height: 1;
   color: var(--c-title);
-  text-shadow: 0 0 22px var(--c-title), 0 0 50px rgba(0,229,255,.25);
+  text-shadow: 0 0 22px var(--c-title), 0 0 50px rgba(255,242,3,.25);
   letter-spacing: 5px;
   margin-bottom: 4px;
 }
